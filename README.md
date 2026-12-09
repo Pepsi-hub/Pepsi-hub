@@ -4,5 +4,5 @@ AI Developer Intern at Gijima, based in Pretoria, South Africa. I build web appl
 
 ## Public projects
 
-- [Load Shedding Tracker](https://github.com/Pepsi-hub/Load-Shedding-Tracker-System) reviews simulated outage schedules, areas and trends in a South African context. Built with React and TypeScript.
+- [Load Shedding Tracker](https://github.com/Pepsi-hub/Load-Shedding-Tracker-System) reviews simulated outage schedules, areas and trends in a South African context. Built with React and TypeScript. [Open the tracker demo](https://pepsi-hub.github.io/Load-Shedding-Tracker-System/).
 - [Document Review Queue](https://github.com/Pepsi-hub/document-review-queue) demonstrates how a batch can retain successful results and retry a single failed document. Built with FastAPI, React and SQLite, with regression tests and fictional records.
